@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azel Store</title>
+
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND ANIMASI */
+body {
+  height: 100vh;
+  background: linear-gradient(270deg, #1e1e2f, #3a3a6a, #6a5acd);
+  background-size: 600% 600%;
+  animation: gradientBG 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* CARD */
+.card {
+  background: white;
+  color: black;
+  width: 350px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.content {
+  padding: 20px;
+}
+
+.content h2 {
+  margin-bottom: 10px;
+}
+
+.desc {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* HARGA */
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #4CAF50;
+  margin-bottom: 20px;
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0% {opacity: 1;}
+  50% {opacity: 0.5;}
+  100% {opacity: 1;}
+}
+
+/* BUTTON */
+.btn {
+  background: linear-gradient(45deg, #ff9800, #ff5722);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* BADGE */
+.badge {
+  position: absolute;
+  background: red;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 0 0 10px 0;
+  font-size: 12px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+  <div class="badge">LIMITED</div>
+  <img src="https://via.placeholder.com/400x250" alt="Azel">
+
+  <div class="content">
+    <h2>Azel</h2>
+    <p class="desc">Karakter paling langka, unik, dan paling rajin. Hanya untuk kolektor sultan 😎</p>
+
+    <div class="price">Harga: Rp 1 trilliun + traktir bakso 🍜</div>
+
+    <button class="btn" onclick="alert('Ini cuma buat seru-seruan 😄')">
+      Beli Sekarang
+    </button>
+  </div>
+</div>
+
+</body>
+</html>
